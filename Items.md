@@ -1,3 +1,10 @@
+# Project / Folder / Directory
+
+Путь к каталогу в котором находится *.idea*.
+
+
+
+
 # Scope
 
 Тег для файла.
