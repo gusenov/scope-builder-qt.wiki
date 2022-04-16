@@ -1,0 +1,6 @@
+- Open Folder
+- Close Folder
+- Create Scope
+- Delete Scope
+- Add File to Scope
+- Remove File from Scope
